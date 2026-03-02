@@ -3,9 +3,9 @@ import HeroSection from "@/components/HeroSection";
 import TrustBanner from "@/components/TrustBanner";
 import ServicesSection from "@/components/ServicesSection";
 import GallerySection from "@/components/GallerySection";
-import Footer from "@/components/Footer";
-import Places from "@/components/places";
 import HomeBlogs from "@/components/HomeBlogs";
+import Places from "@/components/Places"; // ✅ FIXED (Capital P)
+import Footer from "@/components/Footer";
 
 const Index = () => {
   return (
